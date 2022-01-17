@@ -1,1 +1,1 @@
-All files licensed by CC-BY
+All Wiki's content is licensed under CC-BY
